@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>KSK HRMS – Simple HR, Attendance & Payroll Software for Indian Companies | KSK Tools</title>
-<meta name="description" content="KSK HRMS: attendance, leave, payroll (PF, ESI, PT, TDS) and a field staff mobile app with face attendance and live location. Built for Indian companies. From ₹3,000 a month.">
+<meta name="description" content="KSK HRMS: attendance, leave, payroll (PF, ESI, PT, TDS) and a field staff mobile app with face attendance and live location. Built for Indian companies. From ₹1,500 a month.">
 <link rel="icon" type="image/png" href="img/icon.png">
 <link rel="apple-touch-icon" href="img/icon.png">
 <meta property="og:title" content="KSK HRMS – Simple HR, Attendance & Payroll Software">
@@ -189,6 +189,52 @@ footer a:hover{color:#fff}
 .copy{border-top:1px solid rgba(255,255,255,.1);margin-top:40px;padding-top:22px;font-size:14px}
 .float{position:fixed;right:22px;bottom:22px;z-index:60;width:58px;height:58px;border-radius:50%;background:var(--wa);display:grid;place-items:center;box-shadow:0 10px 30px rgba(22,163,74,.45)}
 .float svg{width:30px;height:30px}
+
+/* ---- visual upgrade ---- */
+.prices{grid-template-columns:repeat(5,1fr);gap:14px}
+.pc{padding:26px 18px;transition:transform .25s,box-shadow .25s}
+.pc .amt{font-size:27px}
+.pc .tag.tg{background:#16A34A}
+.pc.mini{border-color:#BBF7D0;background:linear-gradient(180deg,#F0FDF4,#fff 45%)}
+.pc:hover,.f:hover,.step:hover,.stat:hover,.ind:hover{transform:translateY(-6px);box-shadow:0 22px 44px rgba(15,23,42,.10)}
+.f,.step,.stat{transition:transform .25s,box-shadow .25s}
+.stat{position:relative;overflow:hidden}
+.stat:before{content:"";position:absolute;left:0;top:0;right:0;height:4px;background:linear-gradient(90deg,#2563EB,#06B6D4)}
+.stat:nth-child(2):before{background:linear-gradient(90deg,#16A34A,#84CC16)}
+.stat:nth-child(3):before{background:linear-gradient(90deg,#7C3AED,#EC4899)}
+.stat:nth-child(4):before{background:linear-gradient(90deg,#EA580C,#F59E0B)}
+.stat .n{background:linear-gradient(90deg,#0B2A5B,#2563EB);-webkit-background-clip:text;background-clip:text;color:transparent}
+.fgrid .f:nth-child(6n+1) .ic{background:#EFF6FF}.fgrid .f:nth-child(6n+1) .ic svg{stroke:#2563EB}
+.fgrid .f:nth-child(6n+2) .ic{background:#F5F3FF}.fgrid .f:nth-child(6n+2) .ic svg{stroke:#7C3AED}
+.fgrid .f:nth-child(6n+3) .ic{background:#FFF7ED}.fgrid .f:nth-child(6n+3) .ic svg{stroke:#EA580C}
+.fgrid .f:nth-child(6n+4) .ic{background:#F0FDF4}.fgrid .f:nth-child(6n+4) .ic svg{stroke:#16A34A}
+.fgrid .f:nth-child(6n+5) .ic{background:#FFF1F2}.fgrid .f:nth-child(6n+5) .ic svg{stroke:#E11D48}
+.fgrid .f:nth-child(6n+6) .ic{background:#ECFEFF}.fgrid .f:nth-child(6n+6) .ic svg{stroke:#0891B2}
+.step:nth-child(2):before{background:linear-gradient(135deg,#7C3AED,#6D28D9)}
+.step:nth-child(3):before{background:linear-gradient(135deg,#EA580C,#C2410C)}
+.step:nth-child(4):before{background:linear-gradient(135deg,#16A34A,#15803D)}
+#industries{padding-top:24px}
+.inds{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:44px;text-align:left}
+.ind{background:var(--p);border:1px solid rgba(15,23,42,.06);border-radius:20px;padding:24px;transition:transform .25s,box-shadow .25s}
+.ind span{width:54px;height:54px;border-radius:16px;background:#fff;display:grid;place-items:center;font-size:28px;box-shadow:0 6px 16px rgba(15,23,42,.08);margin-bottom:14px}
+.ind h4{margin:0 0 6px;font-size:18px;color:var(--c)}
+.ind p{margin:0;color:#475569;font-size:15px}
+.stage{position:relative}
+.fb{position:absolute;z-index:5;display:flex;align-items:center;gap:10px;background:#fff;color:var(--ink);border-radius:14px;padding:10px 14px;box-shadow:0 18px 40px rgba(2,6,23,.28);animation:bob 5s ease-in-out infinite;white-space:nowrap}
+.fb b{display:block;font-size:14px;color:var(--navy)}
+.fb small{font-size:12px;color:var(--muted)}
+.fb .d{width:32px;height:32px;border-radius:10px;display:grid;place-items:center;font-weight:800;color:#fff;font-size:15px}
+.fb .g{background:#16A34A}.fb .b{background:#2563EB}.fb .o{background:#FFEDD5}
+.fb1{left:2%;top:34%}
+.fb2{left:30%;bottom:10%;animation-delay:-1.7s}
+.fb3{right:23%;top:6%;animation-delay:-3.2s}
+@keyframes bob{0%,100%{transform:translateY(0)}50%{transform:translateY(-10px)}}
+.js .rv{opacity:0;transform:translateY(26px);transition:opacity .7s ease,transform .7s ease}
+.js .rv.in{opacity:1;transform:none}
+@media (prefers-reduced-motion:reduce){.fb{animation:none}.js .rv{opacity:1;transform:none;transition:none}}
+@media (max-width:1200px){.prices{grid-template-columns:repeat(3,1fr)}}
+@media (max-width:1000px){.inds{grid-template-columns:1fr 1fr}.fb3{display:none}.fb2{left:4%;bottom:4%}.fb1{top:8%;left:2%}}
+@media (max-width:600px){.inds{grid-template-columns:1fr}.prices{grid-template-columns:1fr}.fb{display:none}.pc ul{display:none}.pc .pm{margin-bottom:14px}}
 /* responsive */
 @media (max-width:1000px){
  .menu a:not(.btn):not(.hl){display:none}
@@ -249,13 +295,13 @@ footer a:hover{color:#fff}
     <a class="btn b-ghost" href="#pricing">See Pricing</a>
    </div>
    <ul class="ticks">
-    <li><svg viewBox="0 0 24 24" fill="none" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6L9 17l-5-5"/></svg>From ₹3,000 a month</li>
+    <li><svg viewBox="0 0 24 24" fill="none" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6L9 17l-5-5"/></svg>From ₹1,500 a month</li>
     <li><svg viewBox="0 0 24 24" fill="none" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6L9 17l-5-5"/></svg>Android app included</li>
     <li><svg viewBox="0 0 24 24" fill="none" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6L9 17l-5-5"/></svg>PF · ESI · PT · TDS ready</li>
    </ul>
   </div>
   <a class="pricebox" href="#pricing">
-   <div><small>Cloud plans from</small><b>₹3,000<span>/month</span></b></div>
+   <div><small>Cloud plans from</small><b>₹1,500<span>/month</span></b></div>
    <i></i>
    <div><small>Own server licence</small><b>₹2,00,000<span> one-time</span></b></div>
    <em>See all prices →</em>
@@ -263,6 +309,9 @@ footer a:hover{color:#fff}
   <div class="stage">
    <div class="laptop"><div class="bar"><i></i><i></i><i></i></div><img src="img/hr_dashboard.jpg" alt="KSK HRMS HR dashboard" width="1600" height="1000"></div>
    <div class="phone"><img src="img/app.jpg" alt="KSK HRMS employee mobile app" width="390" height="800"></div>
+   <div class="fb fb1"><span class="d g">✓</span><div><b>Face matched</b><small>Ravi · 09:02 AM · on site</small></div></div>
+   <div class="fb fb2"><span class="d b">₹</span><div><b>Payroll done</b><small>128 payslips in 2 minutes</small></div></div>
+   <div class="fb fb3"><span class="d o">📍</span><div><b>8 staff on field</b><small>Live route &amp; distance</small></div></div>
   </div>
  </div>
 </section>
@@ -280,7 +329,7 @@ footer a:hover{color:#fff}
 
 <section class="alt" style="padding:56px 0">
  <div class="wrap stats">
-  <div class="stat"><div class="n">₹3,000<small>/month</small></div><p>Starting price for up to 50 employees</p></div>
+  <div class="stat"><div class="n">₹1,500<small>/month</small></div><p>Starting price for up to 25 employees</p></div>
   <div class="stat"><div class="n">1-tap</div><p>Face attendance for field staff</p></div>
   <div class="stat"><div class="n">5 roles</div><p>Admin, HR, Approver, Tracker, Employee</p></div>
   <div class="stat"><div class="n">Days</div><p>Not months – setup and training included</p></div>
@@ -293,6 +342,9 @@ footer a:hover{color:#fff}
   <h2>Simple, clear pricing</h2>
   <p class="lead2">Choose by the number of active employees. Every module included.</p>
   <div class="prices" style="text-align:left">
+   <div class="pc mini"><span class="tag tg">New</span><h4>Mini</h4><div class="emp">Up to 25 employees</div><div class="amt">₹18,000<small>/year</small></div><div class="pm">just ₹1,500 a month</div>
+    <ul><li>All modules</li><li>Android app for all</li><li>Hosting &amp; backups</li><li>Updates &amp; support</li></ul>
+    <a class="btn b-line" href="https://wa.me/919059382725?text=Hi%2C%20I%20am%20interested%20in%20the%20KSK%20HRMS%20Mini%20plan." target="_blank" rel="noopener">Get started</a></div>
    <div class="pc"><h4>Starter</h4><div class="emp">Up to 50 employees</div><div class="amt">₹36,000<small>/year</small></div><div class="pm">just ₹3,000 a month</div>
     <ul><li>All modules</li><li>Android app for all</li><li>Hosting &amp; backups</li><li>Updates &amp; support</li></ul>
     <a class="btn b-line" href="https://wa.me/919059382725?text=Hi%2C%20I%20am%20interested%20in%20the%20KSK%20HRMS%20Starter%20plan." target="_blank" rel="noopener">Get started</a></div>
@@ -311,10 +363,25 @@ footer a:hover{color:#fff}
    <div><div class="amt">₹2,00,000<small> one-time</small></div><p>Up to 250 employees · above 250 on request</p></div>
    <a class="btn b-white" href="https://wa.me/919059382725?text=Hi%2C%20I%20am%20interested%20in%20the%20KSK%20HRMS%20Own%20Server%20Licence." target="_blank" rel="noopener">Ask about it</a>
   </div>
-  <p class="pnote">One-time setup &amp; training fee for cloud plans: ₹10,000 (first year only). More than 500 employees: price on request.<br>Plan is chosen by the number of active employees, confirmed at setup. Prices valid until 31 March 2027.</p>
+  <p class="pnote">One-time setup &amp; training fee for cloud plans: just ₹5,000 (first year only). More than 500 employees: price on request.<br>Plan is chosen by the number of active employees, confirmed at setup. Prices valid until 31 March 2027.</p>
  </div>
 </section>
 
+<section id="industries">
+ <div class="wrap center">
+  <span class="eyebrow">Who it's for</span>
+  <h2>Built for companies like yours</h2>
+  <p class="lead2">Especially useful when staff work in shifts, at many sites or out in the field.</p>
+  <div class="inds">
+   <div class="ind" style="--c:#E11D48;--p:#FFF1F2"><span>🏥</span><h4>Hospitals &amp; clinics</h4><p>Nurses and staff on rotating shifts, night duty and overtime.</p></div>
+   <div class="ind" style="--c:#2563EB;--p:#EFF6FF"><span>🛡️</span><h4>Security &amp; manpower</h4><p>Guards at many client sites – face + GPS proves who reported.</p></div>
+   <div class="ind" style="--c:#EA580C;--p:#FFF7ED"><span>🏗️</span><h4>Construction</h4><p>Site-wise attendance, contract workers and advances.</p></div>
+   <div class="ind" style="--c:#16A34A;--p:#F0FDF4"><span>🌱</span><h4>Seeds, agri &amp; pharma</h4><p>Field sales teams with daily routes, visits and expenses.</p></div>
+   <div class="ind" style="--c:#7C3AED;--p:#F5F3FF"><span>🏭</span><h4>Manufacturing</h4><p>Biometric attendance, shifts, PF/ESI payroll in minutes.</p></div>
+   <div class="ind" style="--c:#0891B2;--p:#ECFEFF"><span>🚚</span><h4>Logistics &amp; services</h4><p>Drivers and technicians tracked on a live map.</p></div>
+  </div>
+ </div>
+</section>
 <section class="alt" id="features">
  <div class="wrap">
   <div class="row">
@@ -522,5 +589,13 @@ footer a:hover{color:#fff}
 
 <a class="float" href="https://wa.me/919059382725?text=Hi%2C%20I%20am%20interested%20in%20KSK%20HRMS." target="_blank" rel="noopener" aria-label="WhatsApp us"><svg viewBox="0 0 24 24" fill="#fff"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm5.6 14.2c-.2.6-1.4 1.2-1.9 1.3-.5.1-1.1.1-1.8-.1-.4-.1-1-.3-1.7-.6-3-1.3-4.9-4.3-5.1-4.5-.1-.2-1.2-1.6-1.2-3s.8-2.2 1-2.5c.3-.3.6-.4.8-.4h.6c.2 0 .4 0 .6.5l.9 2.1c.1.2.1.4 0 .6l-.4.6-.4.5c-.1.1-.3.3-.1.6.2.3.8 1.3 1.7 2.1 1.2 1 2.2 1.4 2.5 1.5.3.2.5.1.7-.1l.9-1.1c.2-.3.4-.2.7-.1l2 1c.3.1.5.2.6.3.1.2.1.8-.1 1.3z"/></svg></a>
 
+<script>
+document.documentElement.classList.add('js');
+(function(){var els=document.querySelectorAll('.stat,.pc,.own,.row,.f,.ind,.step,.cmpt,.final,section h2');
+els.forEach(function(e){e.classList.add('rv')});
+if(!('IntersectionObserver' in window)){els.forEach(function(e){e.classList.add('in')});return;}
+var io=new IntersectionObserver(function(en){en.forEach(function(x){if(x.isIntersecting){x.target.classList.add('in');io.unobserve(x.target)}})},{threshold:.12,rootMargin:'0px 0px -40px 0px'});
+els.forEach(function(e){io.observe(e)});})();
+</script>
 </body>
 </html>
