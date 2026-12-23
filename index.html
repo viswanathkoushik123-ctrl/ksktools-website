@@ -236,6 +236,20 @@ footer a:hover{color:#fff}
 @media (max-width:1000px){.inds{grid-template-columns:1fr 1fr}.fb3{display:none}.fb2{left:4%;bottom:4%}.fb1{top:8%;left:2%}}
 @media (max-width:600px){.inds{grid-template-columns:1fr}.prices{grid-template-columns:1fr}.fb{display:none}.pc ul{display:none}.pc .pm{margin-bottom:14px}}
 @media (max-width:700px){.cmp table,.cmp tbody{display:block;font-size:13px}.cmp tr{display:grid;grid-template-columns:1fr 1fr 1fr}.cmp th,.cmp td{padding:9px 8px;border-bottom:0}.cmp th{font-size:10px;letter-spacing:.02em}.cmp th:first-child{display:none}.cmp td:first-child{grid-column:1/-1;background:#F8FAFC;color:var(--navy);border-top:1px solid var(--line);padding:8px}.cmp td{border-bottom:0}}
+.about{display:grid;grid-template-columns:1.1fr 1fr;gap:56px;align-items:center}
+.ab-txt h2{text-align:left;margin:10px 0 18px}
+.ab-txt p{color:#475569;font-size:17px;margin:0 0 14px}
+.founder{display:grid;grid-template-columns:auto 1fr;gap:6px 14px;align-items:center;margin-top:26px;padding:20px 22px;background:linear-gradient(135deg,#0B2A5B,#1D4ED8);border-radius:18px;color:#fff}
+.founder .fav{width:48px;height:48px;border-radius:50%;background:#fff;color:#1D4ED8;display:grid;place-items:center;font-weight:800;font-size:22px}
+.founder b{display:block;font-size:17px}.founder small{color:#BFDBFE;font-size:13px}
+.founder q{grid-column:1/-1;font-style:italic;color:#DBEAFE;font-size:15px;margin-top:6px;quotes:"\201C" "\201D"}
+.ab-cards{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+.abc{background:var(--p);border-radius:18px;padding:22px;border:1px solid rgba(15,23,42,.06);transition:transform .25s,box-shadow .25s}
+.abc:hover{transform:translateY(-6px);box-shadow:0 22px 44px rgba(15,23,42,.10)}
+.abc span{width:46px;height:46px;border-radius:14px;background:#fff;display:grid;place-items:center;font-size:24px;box-shadow:0 6px 16px rgba(15,23,42,.08);margin-bottom:12px}
+.abc h4{margin:0 0 6px;color:var(--c);font-size:17px}.abc p{margin:0;color:#475569;font-size:14.5px}
+@media (max-width:1000px){.about{grid-template-columns:1fr;gap:32px}}
+@media (max-width:600px){.ab-cards{grid-template-columns:1fr}.ab-txt p{font-size:16px}}
 /* responsive */
 @media (max-width:1000px){
  .menu a:not(.btn):not(.hl){display:none}
@@ -278,6 +292,7 @@ footer a:hover{color:#fff}
    <a href="#features">Features</a>
    <a href="#field">Field app</a>
    <a href="#pricing" class="hl">Pricing</a>
+   <a href="#about">About</a>
    <a href="#faq">FAQ</a>
    <a class="btn b-blue" href="https://hrmsdemo.tryasp.net" target="_blank" rel="noopener">Try Live Demo</a>
   </nav>
@@ -547,6 +562,27 @@ footer a:hover{color:#fff}
  </div>
 </section>
 
+<section id="about">
+ <div class="wrap">
+  <div class="about">
+   <div class="ab-txt">
+    <span class="eyebrow">About us</span>
+    <h2>Built by someone who has run payroll</h2>
+    <p>KSK Tools makes simple, affordable business software for Indian companies. Our first product, <b>KSK HRMS</b>, was built by a finance professional who has handled payroll, PF, ESI, TDS and statutory compliance first-hand – every month, with real deadlines.</p>
+    <p>We saw the same problems again and again: attendance registers that don't match, salary sheets full of manual errors, no way to know whether field staff actually reached the site, and HR software priced for big corporates. KSK HRMS fixes these with one simple system at a fair, flat price.</p>
+    <div class="founder"><span class="fav">K</span><div><b>Koushik</b><small>Founder, KSK Tools</small></div>
+     <q>Every feature in KSK HRMS comes from a real problem I faced while running payroll. If it makes your HR team's month easier, we've done our job.</q></div>
+   </div>
+   <div class="ab-cards">
+    <div class="abc" style="--c:#2563EB;--p:#EFF6FF"><span>&#128188;</span><h4>Real payroll experience</h4><p>Designed around Indian rules – PF, ESI, PT for AP &amp; Telangana, TDS and Form 16.</p></div>
+    <div class="abc" style="--c:#16A34A;--p:#F0FDF4"><span>&#129534;</span><h4>Honest, flat pricing</h4><p>One price by company size. Every module included. No per-employee surprises.</p></div>
+    <div class="abc" style="--c:#7C3AED;--p:#F5F3FF"><span>&#128274;</span><h4>Your data is safe</h4><p>Secure login, role-based access, regular backups – or keep it on your own server.</p></div>
+    <div class="abc" style="--c:#EA580C;--p:#FFF7ED"><span>&#128172;</span><h4>Personal support</h4><p>Talk directly to the people who built it on WhatsApp – reply within one working day.</p></div>
+   </div>
+  </div>
+ </div>
+</section>
+
 <section class="alt" id="faq">
  <div class="wrap center">
   <span class="eyebrow">FAQ</span>
@@ -585,7 +621,7 @@ footer a:hover{color:#fff}
     <a class="brand" href="#top"><svg width="34" height="34" viewBox="0 0 100 100" aria-hidden="true"><rect width="100" height="100" rx="22" fill="#2563EB"/><path d="M30 24V76" stroke="#fff" stroke-width="12" stroke-linecap="round"/><path d="M70 24L42 50L70 76" stroke="#fff" stroke-width="12" stroke-linecap="round" stroke-linejoin="round" fill="none"/><circle cx="74" cy="50" r="7" fill="#93C5FD"/></svg><span>KSK <b style="color:#93C5FD">Tools</b></span></a>
     <p style="max-width:340px;margin-top:14px">Practical business software for Indian companies. KSK HRMS: simple HR, attendance and payroll, priced for small and growing businesses.</p>
    </div>
-   <div><h5>Product</h5><a href="#features">Features</a><a href="#field">Field staff app</a><a href="#pricing">Pricing</a><a href="#faq">FAQ</a></div>
+   <div><h5>Product</h5><a href="#features">Features</a><a href="#field">Field staff app</a><a href="#pricing">Pricing</a><a href="#about">About us</a><a href="#faq">FAQ</a></div>
    <div><h5>Contact</h5><a href="mailto:sales@ksktools.in">sales@ksktools.in</a><a href="https://wa.me/919059382725" target="_blank" rel="noopener">WhatsApp (messages only)</a><a href="https://hrmsdemo.tryasp.net" target="_blank" rel="noopener">Live demo</a></div>
   </div>
   <div class="copy">© 2026 KSK Tools. All rights reserved.</div>
@@ -596,7 +632,7 @@ footer a:hover{color:#fff}
 
 <script>
 document.documentElement.classList.add('js');
-(function(){var els=document.querySelectorAll('.stat,.pc,.own,.row,.f,.ind,.step,.cmpt,.final,section h2');
+(function(){var els=document.querySelectorAll('.stat,.pc,.own,.row,.f,.ind,.step,.cmpt,.final,.abc,.founder,section h2');
 els.forEach(function(e){e.classList.add('rv')});
 if(!('IntersectionObserver' in window)){els.forEach(function(e){e.classList.add('in')});return;}
 var io=new IntersectionObserver(function(en){en.forEach(function(x){if(x.isIntersecting){x.target.classList.add('in');io.unobserve(x.target)}})},{threshold:.12,rootMargin:'0px 0px -40px 0px'});
