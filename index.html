@@ -161,7 +161,7 @@ h1 em{font-style:normal;background:linear-gradient(90deg,#93C5FD,#60A5FA);-webki
 .own .amt small{font-size:15px;color:#BFDBFE;font-weight:600;letter-spacing:0}
 .pnote{text-align:center;color:var(--muted);font-size:14px;margin-top:20px}
 /* compare */
-.cmp{max-width:900px;margin:44px auto 0;border:1px solid var(--line);border-radius:18px;overflow:hidden;background:#fff}
+.cmp{max-width:1040px;overflow-x:auto;margin:44px auto 0;border:1px solid var(--line);border-radius:18px;overflow:hidden;background:#fff}
 .cmp table{width:100%;border-collapse:collapse;font-size:16px}
 .cmp th,.cmp td{padding:16px 22px;text-align:left;border-bottom:1px solid var(--line)}
 .cmp tr:last-child td{border-bottom:0}
@@ -235,6 +235,7 @@ footer a:hover{color:#fff}
 @media (max-width:1200px){.prices{grid-template-columns:repeat(3,1fr)}}
 @media (max-width:1000px){.inds{grid-template-columns:1fr 1fr}.fb3{display:none}.fb2{left:4%;bottom:4%}.fb1{top:8%;left:2%}}
 @media (max-width:600px){.inds{grid-template-columns:1fr}.prices{grid-template-columns:1fr}.fb{display:none}.pc ul{display:none}.pc .pm{margin-bottom:14px}}
+@media (max-width:700px){.cmp table,.cmp tbody{display:block;font-size:13px}.cmp tr{display:grid;grid-template-columns:1fr 1fr 1fr}.cmp th,.cmp td{padding:9px 8px;border-bottom:0}.cmp th{font-size:10px;letter-spacing:.02em}.cmp th:first-child{display:none}.cmp td:first-child{grid-column:1/-1;background:#F8FAFC;color:var(--navy);border-top:1px solid var(--line);padding:8px}.cmp td{border-bottom:0}}
 /* responsive */
 @media (max-width:1000px){
  .menu a:not(.btn):not(.hl){display:none}
@@ -528,16 +529,20 @@ footer a:hover{color:#fff}
  <div class="wrap center">
   <span class="eyebrow">Why KSK HRMS</span>
   <h2>More for less</h2>
-  <p class="lead2">Typical HR and payroll software in India for 100 employees, compared with KSK HRMS Standard.</p>
+  <p class="lead2">What companies usually pay for HR &amp; payroll software in India, compared with KSK HRMS.</p>
   <div class="cmp" style="text-align:left">
    <table>
-    <tr><th></th><th>Typical HR software</th><th class="k">KSK HRMS</th></tr>
-    <tr><td>Yearly cost for 100 employees</td><td>About ₹1 – 1.9 lakh</td><td class="k">₹60,000</td></tr>
-    <tr><td>Field staff tracking app</td><td>Often extra</td><td class="k">Included</td></tr>
-    <tr><td>Face attendance for field staff</td><td>Often extra</td><td class="k">Included</td></tr>
-    <tr><td>Install on your own server</td><td>Rarely offered</td><td class="k">Yes, one-time licence</td></tr>
-    <tr><td>Setup time</td><td>Weeks</td><td class="k">A few days</td></tr>
+    <tr><th></th><th>Big-brand HR software</th><th>Basic HR apps</th><th class="k">KSK HRMS</th></tr>
+    <tr><td>How you pay</td><td>Per employee – bill grows as you hire</td><td>Per employee</td><td class="k">One flat price by company size</td></tr>
+    <tr><td>100 employees, per year</td><td>About ₹1 – 2 lakh + GST</td><td>About ₹55,000 – 90,000 + GST</td><td class="k">₹60,000</td></tr>
+    <tr><td>250 employees, per year</td><td>About ₹2.5 – 2.8 lakh + GST</td><td>About ₹1.4 – 2.3 lakh + GST</td><td class="k">₹1,20,000</td></tr>
+    <tr><td>Face attendance + GPS for field staff</td><td>Costlier plan or add-on</td><td>Usually a higher plan</td><td class="k">Included</td></tr>
+    <tr><td>Live field map &amp; daily route</td><td>Often a separate app</td><td>Rarely</td><td class="k">Included</td></tr>
+    <tr><td>Form 16, full &amp; final, Tally export</td><td>Some in higher plans</td><td>Often missing</td><td class="k">Included</td></tr>
+    <tr><td>Install on your own server</td><td>Rarely offered</td><td>Rarely offered</td><td class="k">Yes, one-time licence</td></tr>
+    <tr><td>Setup</td><td>Weeks, setup fee extra</td><td>Varies</td><td class="k">A few days, ₹5,000</td></tr>
    </table>
+   <p style="font-size:13px;color:#64748B;margin:10px 4px 0">Market figures are approximate, based on publicly listed prices of popular HR software in India (December 2026). Actual quotes vary.</p>
   </div>
  </div>
 </section>
