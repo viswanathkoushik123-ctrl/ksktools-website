@@ -160,6 +160,18 @@ h1 em{font-style:normal;background:linear-gradient(90deg,#93C5FD,#60A5FA);-webki
 .own .amt{font-size:34px;font-weight:800;letter-spacing:-1px}
 .own .amt small{font-size:15px;color:#BFDBFE;font-weight:600;letter-spacing:0}
 .pnote{text-align:center;color:var(--muted);font-size:14px;margin-top:20px}
+/* modules in every plan */
+.pc .allm{color:var(--blue);font-weight:700;font-size:14px;margin:-8px 0 18px}
+.mods{margin-top:22px;background:#fff;border:2px solid var(--line);border-radius:20px;padding:34px 36px;text-align:left;scroll-margin-top:90px}
+.mods h3{margin:0;font-size:24px;color:var(--navy)}
+.mods>p{margin:6px 0 26px;color:var(--muted);font-size:16px}
+.mgrid{display:grid;grid-template-columns:repeat(3,1fr);gap:30px 34px}
+.mg h4{margin:0 0 12px;font-size:17px;color:var(--c)}
+.mg ul{list-style:none;margin:0;padding:0;display:grid;gap:8px;font-size:15px;color:#475569}
+.mg li{position:relative;padding-left:22px;line-height:1.4}
+.mg li:before{content:"✓";position:absolute;left:0;color:var(--c);font-weight:800}
+@media (max-width:1000px){.mgrid{grid-template-columns:1fr 1fr}}
+@media (max-width:600px){.mgrid{grid-template-columns:1fr}.mods{padding:26px 22px}.pc .allm{margin:0 0 14px}}
 /* compare */
 .cmp{max-width:1040px;overflow-x:auto;margin:44px auto 0;border:1px solid var(--line);border-radius:18px;overflow:hidden;background:#fff}
 .cmp table{width:100%;border-collapse:collapse;font-size:16px}
@@ -356,28 +368,45 @@ footer a:hover{color:#fff}
  <div class="wrap center">
   <span class="eyebrow">Pricing</span>
   <h2>Simple, clear pricing</h2>
-  <p class="lead2">Choose by the number of active employees. Every module included.</p>
+  <p class="lead2">Choose by the number of active employees. Every plan has the same modules, listed below.</p>
   <div class="prices" style="text-align:left">
    <div class="pc mini"><span class="tag tg">New</span><h4>Mini</h4><div class="emp">Up to 25 employees</div><div class="amt">₹18,000<small>/year</small></div><div class="pm">just ₹1,500 a month</div>
-    <ul><li>All modules</li><li>Android app for all</li><li>Hosting &amp; backups</li><li>Updates &amp; support</li></ul>
+    <ul><li>Attendance, leave &amp; shifts</li><li>Payroll, PF, ESI, TDS &amp; Form 16</li><li>Field staff live map</li><li>Hiring to full &amp; final</li><li>Android app for all</li><li>Hosting, updates &amp; support</li></ul>
+    <a class="allm" href="#modules">See all modules</a>
     <a class="btn b-line" href="https://wa.me/919059382725?text=Hi%2C%20I%20am%20interested%20in%20the%20KSK%20HRMS%20Mini%20plan." target="_blank" rel="noopener">Get started</a></div>
    <div class="pc"><h4>Starter</h4><div class="emp">Up to 50 employees</div><div class="amt">₹36,000<small>/year</small></div><div class="pm">just ₹3,000 a month</div>
-    <ul><li>All modules</li><li>Android app for all</li><li>Hosting &amp; backups</li><li>Updates &amp; support</li></ul>
+    <ul><li>Attendance, leave &amp; shifts</li><li>Payroll, PF, ESI, TDS &amp; Form 16</li><li>Field staff live map</li><li>Hiring to full &amp; final</li><li>Android app for all</li><li>Hosting, updates &amp; support</li></ul>
+    <a class="allm" href="#modules">See all modules</a>
     <a class="btn b-line" href="https://wa.me/919059382725?text=Hi%2C%20I%20am%20interested%20in%20the%20KSK%20HRMS%20Starter%20plan." target="_blank" rel="noopener">Get started</a></div>
    <div class="pc pop"><span class="tag">Most popular</span><h4>Standard</h4><div class="emp">Up to 100 employees</div><div class="amt">₹60,000<small>/year</small></div><div class="pm">just ₹5,000 a month</div>
-    <ul><li>All modules</li><li>Android app for all</li><li>Hosting &amp; backups</li><li>Updates &amp; support</li></ul>
+    <ul><li>Attendance, leave &amp; shifts</li><li>Payroll, PF, ESI, TDS &amp; Form 16</li><li>Field staff live map</li><li>Hiring to full &amp; final</li><li>Android app for all</li><li>Hosting, updates &amp; support</li></ul>
+    <a class="allm" href="#modules">See all modules</a>
     <a class="btn b-blue" href="https://wa.me/919059382725?text=Hi%2C%20I%20am%20interested%20in%20the%20KSK%20HRMS%20Standard%20plan." target="_blank" rel="noopener">Get started</a></div>
    <div class="pc"><h4>Professional</h4><div class="emp">Up to 250 employees</div><div class="amt">₹1,20,000<small>/year</small></div><div class="pm">just ₹10,000 a month</div>
-    <ul><li>All modules</li><li>Android app for all</li><li>Hosting &amp; backups</li><li>Updates &amp; support</li></ul>
+    <ul><li>Attendance, leave &amp; shifts</li><li>Payroll, PF, ESI, TDS &amp; Form 16</li><li>Field staff live map</li><li>Hiring to full &amp; final</li><li>Android app for all</li><li>Hosting, updates &amp; support</li></ul>
+    <a class="allm" href="#modules">See all modules</a>
     <a class="btn b-line" href="https://wa.me/919059382725?text=Hi%2C%20I%20am%20interested%20in%20the%20KSK%20HRMS%20Professional%20plan." target="_blank" rel="noopener">Get started</a></div>
    <div class="pc"><h4>Enterprise</h4><div class="emp">Up to 500 employees</div><div class="amt">₹2,00,000<small>/year</small></div><div class="pm">about ₹16,700 a month</div>
-    <ul><li>All modules</li><li>Android app for all</li><li>Hosting &amp; backups</li><li>Updates &amp; support</li></ul>
+    <ul><li>Attendance, leave &amp; shifts</li><li>Payroll, PF, ESI, TDS &amp; Form 16</li><li>Field staff live map</li><li>Hiring to full &amp; final</li><li>Android app for all</li><li>Hosting, updates &amp; support</li></ul>
+    <a class="allm" href="#modules">See all modules</a>
     <a class="btn b-line" href="https://wa.me/919059382725?text=Hi%2C%20I%20am%20interested%20in%20the%20KSK%20HRMS%20Enterprise%20plan." target="_blank" rel="noopener">Get started</a></div>
   </div>
   <div class="own" style="text-align:left">
    <div><h4>Own Server Licence</h4><p>Installed on your company's own server. Your data stays with you. Installation and an online walkthrough included. New version upgrades available for ₹60,000 when you want them.</p></div>
    <div><div class="amt">₹2,00,000<small> one-time</small></div><p>Up to 250 employees · above 250 on request</p></div>
    <a class="btn b-white" href="https://wa.me/919059382725?text=Hi%2C%20I%20am%20interested%20in%20the%20KSK%20HRMS%20Own%20Server%20Licence." target="_blank" rel="noopener">Ask about it</a>
+  </div>
+  <div class="mods" id="modules">
+   <h3>Included in every plan</h3>
+   <p>The same modules from Mini to Enterprise, and in the Own Server Licence. No add-ons to buy.</p>
+   <div class="mgrid">
+    <div class="mg" style="--c:#2563EB"><h4>Attendance &amp; leave</h4><ul><li>Biometric report upload</li><li>Office punch from the phone, only at the office</li><li>Face + GPS attendance for field staff</li><li>HR manual entry and corrections</li><li>Shifts, weekly roster and overtime</li><li>Leave types, balances and holidays</li><li>Late, early and missing punch review</li></ul></div>
+    <div class="mg" style="--c:#16A34A"><h4>Payroll &amp; compliance</h4><ul><li>Salary calculated from attendance</li><li>PF, ESI, Professional Tax, LWF, TDS</li><li>Payslips and monthly salary sheet</li><li>Salary correction with approval</li><li>Bank transfer, EPF ECR and ESIC files</li><li>Tax declarations and Form 16 (Part B)</li><li>Tally export</li></ul></div>
+    <div class="mg" style="--c:#EA580C"><h4>Field staff</h4><ul><li>Live map of staff on duty</li><li>Day route with distance and stops</li><li>Field attendance and Excel reports</li><li>Customer list</li><li>Customer complaints and service requests</li></ul></div>
+    <div class="mg" style="--c:#7C3AED"><h4>Hiring to exit</h4><ul><li>Job openings and candidates</li><li>Joining and leaving checklists</li><li>Offer, appointment, increment, relieving and experience letters</li><li>Employee documents</li><li>Company assets</li><li>Appraisal and increment</li><li>Full &amp; final with gratuity</li></ul></div>
+    <div class="mg" style="--c:#0891B2"><h4>Requests &amp; employee app</h4><ul><li>Leave and permission requests</li><li>Expense claims with bills</li><li>Salary advances and loans</li><li>Approvals on the phone</li><li>Tasks and team chat</li><li>HR helpdesk</li><li>HR assistant and in-app alerts</li></ul></div>
+    <div class="mg" style="--c:#E11D48"><h4>Control &amp; security</h4><ul><li>Many companies and branches</li><li>Separate logins for Admin, HR, Approver, Tracker and Employee</li><li>Your company logo</li><li>Fingerprint sign-in on the app</li><li>Audit log of changes</li><li>Employee data privacy tools (DPDP)</li></ul></div>
+   </div>
   </div>
   <p class="pnote">One-time setup fee for cloud plans: just ₹5,000 (first year only) – account setup, loading your employee Excel and one online walkthrough. More than 500 employees: price on request.<br>Plan is chosen by the number of active employees, confirmed at setup. Prices valid until 31 March 2027.</p>
  </div>
@@ -426,7 +455,7 @@ footer a:hover{color:#fff}
      <li>Face match – one face can't mark attendance for two people</li>
      <li>GPS location checked at every check-in</li>
      <li>Live map of all field staff, with route, stops and distance</li>
-     <li>Office staff can keep using your biometric device</li>
+     <li>Office staff use your biometric device, or punch from the phone at the office</li>
     </ul>
    </div>
    <div class="vis"><div class="blob"></div>
@@ -508,7 +537,7 @@ footer a:hover{color:#fff}
   <h2>All the HR tools you need</h2>
   <p class="lead2">No add-ons to buy. Every plan includes every module.</p>
   <div class="fgrid" style="text-align:left">
-   <div class="f"><span class="ic"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg></span><h4>Attendance</h4><p>Biometric machine import for office staff, face + GPS for field staff. Late marks and exceptions.</p></div>
+   <div class="f"><span class="ic"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg></span><h4>Attendance</h4><p>Biometric import or office phone punch for office staff, face + GPS for field staff.</p></div>
    <div class="f"><span class="ic"><svg viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="17" rx="2"/><path d="M3 9h18M8 13h3M8 17h6"/></svg></span><h4>Shifts &amp; roster</h4><p>Shift timings, weekly roster and overtime approval.</p></div>
    <div class="f"><span class="ic"><svg viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M3 10h18M8 3v4M16 3v4"/></svg></span><h4>Leave</h4><p>Leave types, balances, holiday calendar and approvals.</p></div>
    <div class="f"><span class="ic"><svg viewBox="0 0 24 24"><rect x="3" y="6" width="18" height="13" rx="2"/><path d="M3 10h18M7 15h4"/></svg></span><h4>Payroll</h4><p>Salary structures, statutory deductions, payslips, bank files.</p></div>
@@ -590,7 +619,7 @@ footer a:hover{color:#fff}
   <div class="faq" style="text-align:left">
    <details><summary>Is there a free demo?</summary><p>Yes. Open the live demo at hrmsdemo.tryasp.net. WhatsApp us and we'll send you the demo login details.</p></details>
    <details><summary>Does it work on mobile phones?</summary><p>Yes. There is an Android app for employees, managers and HR. The website works on any phone, tablet or computer, including iPhones in the browser.</p></details>
-   <details><summary>Is face attendance for all employees?</summary><p>Face attendance is meant for field staff. Office staff continue using your biometric machine – just upload its report – or HR can mark attendance in the software.</p></details>
+   <details><summary>Is face attendance for all employees?</summary><p>Face attendance is meant for field staff. Office staff can use your biometric machine (just upload its report), punch in from the mobile app when they are at the office, or HR can mark attendance.</p></details>
    <details><summary>Does it follow Indian payroll rules?</summary><p>Yes – PF, ESI, Professional Tax, LWF and TDS under the old and new tax regimes, with payslips, bank files and Form 16.</p></details>
    <details><summary>Where is our data stored? Can we keep it on our own server?</summary><p>On cloud plans we host it for you with backups. If you prefer full control, choose the Own Server Licence and it is installed on your company's server.</p></details>
    <details><summary>How long does setup take?</summary><p>Usually a few days. You fill our Excel template, we load it, and your HR team gets one online walkthrough plus short video guides.</p></details>
