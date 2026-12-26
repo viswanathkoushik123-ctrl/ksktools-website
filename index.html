@@ -156,7 +156,7 @@ h1 em{font-style:normal;background:linear-gradient(90deg,#93C5FD,#60A5FA);-webki
 .pc .btn{margin-top:auto;padding:11px;font-size:15px}
 .dnote{margin:16px 0 0;font-size:15px;color:#CBD5E1}.dnote a{color:#fff;font-weight:700}
 .bill{display:flex;justify-content:center;align-items:center;gap:10px;flex-wrap:wrap;margin-top:18px;font-size:15px;color:var(--muted);font-weight:600}.bill b{background:var(--pale);color:var(--blue);padding:7px 16px;border-radius:20px;font-size:14.5px}
-.ways{display:grid;grid-template-columns:repeat(2,1fr);gap:18px;margin-top:40px}
+.ways{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:40px}
 .wc{background:#fff;border:1px solid var(--line);border-top:4px solid var(--c);border-radius:18px;padding:24px;display:flex;flex-direction:column}
 .wc span{width:44px;height:44px;border-radius:12px;background:var(--p);display:grid;place-items:center;font-size:22px}
 .wc h4{margin:14px 0 4px;font-size:19px;color:var(--navy)}
@@ -167,6 +167,26 @@ h1 em{font-style:normal;background:linear-gradient(90deg,#93C5FD,#60A5FA);-webki
 .ph{font-size:26px;color:var(--navy);letter-spacing:-.5px;margin:64px 0 6px}
 #plans,#ownserver{scroll-margin-top:90px}
 @media(max-width:900px){.ways{grid-template-columns:1fr}}
+/* partners */
+#partners{scroll-margin-top:70px}
+.psteps{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;margin-top:36px;text-align:left}
+.ps{background:#fff;border:1px solid var(--line);border-radius:18px;padding:22px}
+.ps b{display:block;margin:12px 0 4px;color:var(--navy);font-size:17px}.ps p{margin:0;color:var(--muted);font-size:15px}
+.ps i{font-style:normal;width:34px;height:34px;border-radius:50%;background:#059669;color:#fff;display:grid;place-items:center;font-weight:800}
+.who{max-width:1040px;margin:34px auto 0;background:#fff;border:1px solid var(--line);border-radius:18px;overflow:hidden;text-align:left}
+.who table{width:100%;border-collapse:collapse;font-size:16px}
+.who th,.who td{padding:14px 20px;border-bottom:1px solid var(--line);text-align:center}
+.who th:first-child,.who td:first-child{text-align:left;color:var(--ink)}
+.who tr:last-child td{border-bottom:0}.who th{background:var(--bg);color:var(--navy);font-size:14px}
+.who .y{color:#059669;font-weight:800}.who .n{color:#94A3B8}
+.pfaq{display:grid;grid-template-columns:1fr 1fr;gap:34px 28px;margin-top:44px;text-align:left;align-items:start}
+.pfaq h3{margin:0 0 12px;font-size:19px;color:#047857}.pfaq>div{display:grid;gap:10px}
+.pfaq summary{font-size:16px;padding:13px 0}.pfaq details p{font-size:15.5px}
+.plogos{display:flex;flex-wrap:wrap;justify-content:center;gap:18px;margin-top:36px}
+.plogos div{background:#fff;border:1px solid var(--line);border-radius:16px;padding:18px 26px;min-width:190px;font-weight:700;color:var(--navy);font-size:15px}
+.plogos img{display:block;height:46px;max-width:170px;object-fit:contain;margin:0 auto 10px}
+@media(max-width:1000px){.psteps{grid-template-columns:1fr 1fr}.pfaq{grid-template-columns:1fr}}
+@media(max-width:600px){.psteps{grid-template-columns:1fr}.who table{font-size:14px}.who th,.who td{padding:11px 8px}.who th{font-size:12px}}
 .own{margin-top:22px;display:grid;grid-template-columns:1.2fr 1fr auto;gap:30px;align-items:center;background:linear-gradient(135deg,#0B2A5B,#123E86);color:#fff;border-radius:20px;padding:32px 36px}
 .own h4{margin:0 0 6px;font-size:22px}
 .own p{margin:0;color:#BFDBFE;font-size:15px}
@@ -318,6 +338,7 @@ footer .copy a{display:inline;color:#CBD5E1;text-decoration:underline}
    <a href="#features">Features</a>
    <a href="#field">Field app</a>
    <a href="#pricing" class="hl">Pricing</a>
+   <a href="#partners">Partners</a>
    <a href="#about">About</a>
    <a href="#faq">FAQ</a>
    <a class="btn b-blue" href="https://hrmsdemo.tryasp.net" target="_blank" rel="noopener">Try Live Demo</a>
@@ -385,11 +406,12 @@ footer .copy a{display:inline;color:#CBD5E1;text-decoration:underline}
   <h2>Simple, clear pricing</h2>
   <p class="lead2">First see which one suits you. Then choose the plan by number of active employees.</p>
   <div class="ways" style="text-align:left">
-   <div class="wc" style="--c:#2563EB;--p:#EFF6FF"><span>🏢</span><h4>Cloud, hosted by us</h4><p>Your own HRMS for your own HR team.</p><ul><li>Your own web address (sub-domain)</li><li>Your own separate database</li><li>One licence per company; branches and sister companies of the same owner can be included</li><li>Admin, HR and approver logins for your team</li><li>Employees mark attendance with their own logins; trackers follow field staff on the map, for one company or all your companies</li><li>Plan by total number of employees</li></ul><a href="#plans">Choose a cloud plan ↓</a></div>
+   <div class="wc" style="--c:#2563EB;--p:#EFF6FF"><span>🏢</span><h4>For one company</h4><p>Your own HRMS for your own HR team. We host it.</p><ul><li>Your own web address (sub-domain)</li><li>Your own separate database</li><li>Branches and sister companies of the same owner can be included</li><li>Admin, HR and approver logins for your team</li><li>Employees mark attendance with their own logins; trackers follow field staff on the map, for one company or all your companies</li><li>Plan by total number of employees</li></ul><a href="#plans">Choose a cloud plan ↓</a></div>
+   <div class="wc" style="--c:#059669;--p:#ECFDF5"><span>🤝</span><h4>For consultants, CA and payroll firms</h4><p>Partner plan: all your clients in one login. We host it.</p><ul><li>Your own address: yourfirm.ksktools.in</li><li>Your logo and "Official Partner of KSK Tools"</li><li>One Partner login for HR work, approvals and payroll of all clients</li><li>Each client can have a login for their own company only, to approve leave and claims</li><li>Employees use their own logins</li><li>Same cloud prices, by total employees of all your clients</li></ul><a href="#partners">See how it works ↓</a></div>
    <div class="wc" style="--c:#0B2A5B;--p:#E2E8F0"><span>🖥️</span><h4>On your own server</h4><p>Pay once and keep all data on your server.</p><ul><li>One-time licence, no yearly fee</li><li>Installation included</li><li>Separate logins for Admin, HR, approver, tracker and every employee</li><li>Up to 250 employees</li><li>New versions optional, as paid upgrades</li></ul><a href="#ownserver">See Own Server Licence ↓</a></div>
   </div>
   <h3 class="ph" id="plans">Cloud plans</h3>
-  <p class="lead2">Every plan has the same modules, listed below.</p>
+  <p class="lead2">The same prices for a company and for a partner. Modules are listed below.</p>
   <div class="bill"><span>Billing available:</span><b>Monthly</b><b>6 months</b><b>Annual</b></div>
   <div class="prices" style="text-align:left">
    <div class="pc mini"><span class="tag tg">New</span><h4>Mini</h4><div class="emp">Up to 25 employees</div><div class="amt">₹18,000<small>/year</small></div><div class="pm">₹1,500 a month</div>
@@ -634,6 +656,73 @@ footer .copy a{display:inline;color:#CBD5E1;text-decoration:underline}
  </div>
 </section>
 
+<section id="partners">
+ <div class="wrap center">
+  <span class="eyebrow">Partner plan</span>
+  <h2>One login for all your clients</h2>
+  <p class="lead2">For consultants, CA firms, and payroll and HR firms. Run HR and payroll for many companies under your own firm's name.</p>
+  <div class="psteps">
+   <div class="ps"><i>1</i><b>We set up your site</b><p>You get yourfirm.ksktools.in with your logo and one Partner login.</p></div>
+   <div class="ps"><i>2</i><b>Add your clients</b><p>Add each company and upload its employees from Excel.</p></div>
+   <div class="ps"><i>3</i><b>Clients approve</b><p>Give a client their own login to approve leave and claims, or approve for them.</p></div>
+   <div class="ps"><i>4</i><b>You run payroll</b><p>Check and confirm the salary, then use the payslips, bank, PF and ESI files.</p></div>
+  </div>
+  <h3 class="ph" style="margin-top:54px">Who sees what</h3>
+  <div class="who"><table>
+   <tr><th></th><th>Partner</th><th>Client</th><th>Employee</th></tr>
+   <tr><td>Companies</td><td>All your clients</td><td>Own company only</td><td>Own details only</td></tr>
+   <tr><td>Approve leave, claims and advances</td><td class="y">Yes</td><td class="y">Yes, own staff</td><td class="n">No</td></tr>
+   <tr><td>Field staff map and routes</td><td class="y">Yes</td><td class="y">Yes, own staff</td><td class="n">Own route only</td></tr>
+   <tr><td>Salary and payroll</td><td class="y">Yes</td><td class="n">No</td><td>Own payslip</td></tr>
+   <tr><td>PF, ESI, TDS and bank files</td><td class="y">Yes</td><td class="n">No</td><td class="n">No</td></tr>
+  </table></div>
+  <h3 class="ph" id="partner-faq">Partner login: questions and answers</h3>
+  <div class="pfaq">
+   <div><h3>Getting started</h3>
+   <details><summary>What is the Partner plan?</summary><p>It is one HRMS for a consultant, CA firm, or payroll or HR firm that looks after many client companies. You manage all of them from one Partner login, on your own web address with your firm's logo.</p></details>
+   <details><summary>What address do we get?</summary><p>Your firm's name with ksktools.in, for example <b>yourfirm.ksktools.in</b>. The ksktools.in part is fixed.</p></details>
+   <details><summary>How do we sign in the first time?</summary><p>Open your address, choose <b>Partner</b>, and enter the username and temporary password we send you. Then change the password. You can also start from the main KSK HRMS login page: click <b>Partner login</b> and type only your firm's name.</p></details>
+   <details><summary>Do we have to type the firm name every time?</summary><p>No. The first time, it asks if you want to save the address on that computer. If you choose Yes, Partner login opens your address directly next time. Only the address is saved, never your password. On a new computer it asks again.</p></details>
+   <details><summary>How do we add a client company?</summary><p>Go to Companies and add the client. Then add its employees one by one or upload them with our Excel template. Employee codes cannot repeat, so give each client its own prefix, for example ABC-001 and XYZ-001.</p></details>
+   </div>
+   <div><h3>Logins and approvals</h3>
+   <details><summary>Who gets which login?</summary><p>There are three kinds. <b>Partner</b>: your firm does the HR work, approvals and payroll for all clients. <b>Client</b>: each client company can have its own login for that company only. <b>Employee</b>: each employee has their own login with a PIN.</p></details>
+   <details><summary>What can a client do in their login?</summary><p>Approve or reject leave, permissions, reimbursements and advances of their own staff, and see their own field staff on the live map with routes and field reports. A client does not see salary, payroll or any other company.</p></details>
+   <details><summary>Whose name does the client see?</summary><p>The sign-in page shows your firm's name and logo. After signing in, the client and their employees see their own company name, with "Managed by" and your firm's name.</p></details>
+   <details><summary>What if a client does not want a login?</summary><p>That is fine. You approve for them. Even when a client has a login, you can see everything that is waiting and approve it. The record shows who approved.</p></details>
+   <details><summary>What can employees do?</summary><p>Mark attendance, apply for leave, see payslips and holidays, ask for an advance, fill the tax declaration and download Form 16. Field staff can also send reimbursement bills. An employee sees only their own details.</p></details>
+   <details><summary>Are all modules included for partners?</summary><p>Partners get attendance, leave, payroll, PF, ESI, TDS, claims, advances, letters, full &amp; final, field staff map and reports. Hiring, appraisal, assets, tasks, chat, helpdesk, customers and complaints are kept off, because a partner usually does not need them. Ask us and we switch them on at no extra cost.</p></details>
+   <details><summary>Can we stop a client's login?</summary><p>Yes. Press Stop on the Client logins page and that login stops showing any data at once. You can start it again or set a new password at any time.</p></details>
+   </div>
+   <div><h3>Data and privacy</h3>
+   <details><summary>Can one client see another client's data?</summary><p>No. Each client login is fixed to one company and each employee login to one person. Every page checks this, even if someone changes the web address by hand. Bills and receipts are checked in the same way.</p></details>
+   <details><summary>Where is our data kept?</summary><p>Your firm has its own database, separate from every other firm and company. All the client companies you add are kept in that one database, and the logins keep them apart.</p></details>
+   <details><summary>One of our clients wants a fully separate database. Is that possible?</summary><p>Yes. That client can take a Company plan, with its own web address, its own database and its own Admin login.</p></details>
+   <details><summary>Can KSK Tools see our data?</summary><p>We keep the System Admin login of a partner site, only for setup, support and maintenance. When we open your site for support, it is written in the audit log. We keep your data confidential.</p></details>
+   </div>
+   <div><h3>Payroll, price and app</h3>
+   <details><summary>How does monthly payroll work?</summary><p>Choose the client and the month. Salary is calculated from attendance and approved leave, with PF, ESI, Professional Tax and TDS. You check it, tick that you have checked it, and confirm. Payslips, bank files, EPF and ESIC files are then ready.</p></details>
+   <details><summary>How is the Partner plan priced?</summary><p>The same prices as the cloud plans above, counted on the <b>total active employees of all your clients</b>. For example, 4 clients with 20 employees each is 80 employees, so the Standard plan at ₹60,000 a year. Setup is ₹5,000 once.</p></details>
+   <details><summary>Can we pay monthly?</summary><p>Yes. Monthly, every 6 months or annually, always in advance.</p></details>
+   <details><summary>What if we cross the employee limit?</summary><p>You move to the next plan. You can add as many client companies as you like within your plan's total employees.</p></details>
+   <details><summary>What does "Official Partner of KSK Tools" mean?</summary><p>It is shown with your logo on your sign-in page and in your Partner login. When you join, and if you agree, we also show your firm's name and logo on this website.</p></details>
+   <details><summary>Is there a phone app?</summary><p>Yes, the same Android app for partners, clients and employees. When it opens the first time, enter your firm's address. On an iPhone, open the address in the browser.</p></details>
+   </div>
+  </div>
+  <p style="margin-top:34px"><a class="btn b-blue" href="https://wa.me/919059382725?text=Hi%2C%20I%20am%20interested%20in%20the%20KSK%20HRMS%20Partner%20plan.%0A%0AName%3A%0AFirm%3A%0ACity%3A%0ANumber%20of%20client%20companies%3A%0ATotal%20employees%3A" target="_blank" rel="noopener">Ask about the Partner plan</a></p>
+ </div>
+</section>
+
+<!-- OUR PARTNERS: hidden until the first firm joins and agrees in writing. Then remove the word "hidden" below and put one
+     <div><img src="img/partners/firm.png" alt="Firm name">Firm name</div> for each firm. -->
+<section id="our-partners" hidden>
+ <div class="wrap center">
+  <span class="eyebrow">Our partners</span>
+  <h2>Official partners of KSK Tools</h2>
+  <div class="plogos"></div>
+ </div>
+</section>
+
 <section class="alt" id="faq">
  <div class="wrap center">
   <span class="eyebrow">FAQ</span>
@@ -644,6 +733,7 @@ footer .copy a{display:inline;color:#CBD5E1;text-decoration:underline}
    <details><summary>Is face attendance for all employees?</summary><p>Face attendance is meant for field staff. Office staff can use your biometric machine (just upload its report), punch in from the mobile app when they are at the office, or HR can mark attendance.</p></details>
    <details><summary>Does it follow Indian payroll rules?</summary><p>Yes – PF, ESI, Professional Tax, LWF and TDS under the old and new tax regimes, with payslips, bank files and Form 16.</p></details>
    <details><summary>Where is our data stored? Can we keep it on our own server?</summary><p>On cloud plans we host it for you with backups. If you prefer full control, choose the Own Server Licence and it is installed on your company's server.</p></details>
+   <details><summary>I am a consultant with many client companies. Is there a plan for me?</summary><p>Yes, the Partner plan: one login for all your clients, on your own web address with your logo. See <a href="#partners">how it works</a>.</p></details>
    <details><summary>Can we pay monthly?</summary><p>Yes. Cloud plans can be paid monthly, every 6 months or annually, always in advance. The ₹5,000 setup fee is paid once, with the first payment.</p></details>
    <details><summary>How long does setup take?</summary><p>Usually a few days. We set up your account and give your HR team one online walkthrough. You fill our Excel template and upload your employees yourself.</p></details>
    <details><summary>How do we contact you?</summary><p>WhatsApp us at +91 90593 82725 (messages only, please – no calls) or email sales@ksktools.in. We reply within one working day.</p></details>
@@ -673,7 +763,7 @@ footer .copy a{display:inline;color:#CBD5E1;text-decoration:underline}
     <a class="brand" href="#top"><svg width="34" height="34" viewBox="0 0 100 100" aria-hidden="true"><rect width="100" height="100" rx="22" fill="#2563EB"/><path d="M30 24V76" stroke="#fff" stroke-width="12" stroke-linecap="round"/><path d="M70 24L42 50L70 76" stroke="#fff" stroke-width="12" stroke-linecap="round" stroke-linejoin="round" fill="none"/><circle cx="74" cy="50" r="7" fill="#93C5FD"/></svg><span>KSK <b style="color:#93C5FD">Tools</b></span></a>
     <p style="max-width:340px;margin-top:14px">Practical business software for Indian companies. KSK HRMS: simple HR, attendance and payroll, priced for small and growing businesses.</p>
    </div>
-   <div><h5>Product</h5><a href="#features">Features</a><a href="#field">Field staff app</a><a href="#pricing">Pricing</a><a href="#about">About us</a><a href="#faq">FAQ</a></div>
+   <div><h5>Product</h5><a href="#features">Features</a><a href="#field">Field staff app</a><a href="#pricing">Pricing</a><a href="#partners">Partner plan</a><a href="#about">About us</a><a href="#faq">FAQ</a></div>
    <div><h5>Contact</h5><a href="mailto:sales@ksktools.in">sales@ksktools.in</a><a href="https://wa.me/919059382725" target="_blank" rel="noopener">WhatsApp (messages only)</a><a href="https://hrmsdemo.tryasp.net" target="_blank" rel="noopener">Live demo</a></div>
   </div>
   <div class="copy">© 2026 KSK Tools. All rights reserved. &nbsp;·&nbsp; <a href="privacy.html">Privacy Policy</a> &nbsp;·&nbsp; <a href="terms.html">Terms &amp; Conditions</a></div>
